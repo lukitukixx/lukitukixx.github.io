@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<!--
+  index.html: el CONTENIDO de la web (textos, foto y estructura).
+  - styles.css decide cómo se ve.
+  - script.js añade el comportamiento (menú del móvil, animaciones al hacer scroll, copiar email).
+  Para cambiar un texto: búscalo aquí, edítalo, guarda y recarga el navegador.
+-->
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lucas Ramón Manzano – Artificial Intelligence student</title>
+  <meta name="description" content="Lucas Ramón Manzano, second-year Artificial Intelligence student at the University of Groningen.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070A14">
+  <!-- Cómo se ve la web al compartir el enlace (WhatsApp, LinkedIn...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucas Ramón Manzano">
+  <meta property="og:description" content="Second-year Artificial Intelligence student at the University of Groningen.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <!-- script.js se carga al final del análisis de la página (defer). Si no llega a cargarse, la web se ve igual, solo que sin animaciones. -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Fondo oscuro con degradado suave (puro decorado) -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ CABECERA Y MENÚ ============ -->
+  <header class="site-header">
+    <div class="nav-bar glass">
+      <a class="brand" href="#top">Lucas Ramón</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <nav id="menu" class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-title" id="hero-title" data-reveal>Lucas Ramón Manzano</h1>
+          <p class="hero-role" data-reveal style="--delay: 0.08s">Second-year Artificial Intelligence student at the University&nbsp;of&nbsp;Groningen</p>
+          <p class="hero-lead" data-reveal style="--delay: 0.16s">I believe AI is the future. I follow the field closely, from new releases to research breakthroughs, and I'm always ready to learn.</p>
+          <div class="hero-actions" data-reveal style="--delay: 0.24s">
+            <a class="button button--primary" href="#contact">Get in touch</a>
+            <a class="button glass" href="#projects">See projects</a>
+          </div>
+        </div>
+
+        <!-- Para cambiar la foto, sustituye images/lucas.jpg (vertical, proporción 4:5) -->
+        <figure class="portrait glass" data-reveal style="--delay: 0.12s">
+          <img src="images/lucas.jpg" width="800" height="1000" alt="Portrait of Lucas Ramón Manzano">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 class="section-title" id="about-title" data-reveal>About me</h2>
+        <div class="about-grid">
+          <div class="glass card about-card" data-reveal>
+            <p class="statement">I'm passionate about technology, and I'm convinced AI will shape the future.</p>
+            <p>I keep a close eye on the field: news, product launches and new discoveries. Whatever comes next, I'm always willing to learn it.</p>
+            <p>I started out in Physics at the University of Groningen. After two years I switched to Artificial Intelligence, because technology was what interested me most.</p>
+            <p class="aside">Outside of AI, I'm also interested in financial markets.</p>
+          </div>
+
+          <dl class="glass card facts" data-reveal style="--delay: 0.1s">
+            <div>
+              <dt>Studying</dt>
+              <dd>BSc Artificial Intelligence, second&nbsp;year</dd>
+            </div>
+            <div>
+              <dt>Previously</dt>
+              <dd>Physics, two years</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>Spanish (native)<br>English (C1, IELTS 7.0)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <!-- Del más reciente al más antiguo. Para añadir uno, copia un <li> entero y cambia los textos. -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="wrap">
+        <h2 class="section-title" id="education-title" data-reveal>Education</h2>
+        <ol class="glass card timeline" data-reveal>
+          <li class="timeline-item is-current">
+            <p class="date">2025 – present</p>
+            <h3>BSc Artificial Intelligence</h3>
+            <p class="place">University of Groningen</p>
+            <p class="note">Currently in my second year.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">2023 – 2025</p>
+            <h3>BSc Physics</h3>
+            <p class="place">University of Groningen</p>
+            <p class="note">Two years of physics before switching to Artificial Intelligence.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">2023</p>
+            <h3>Real Estate Lending Advisor certification</h3>
+            <p class="place">AIF</p>
+            <p class="note">Earned while working at Idealista.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">2020 – 2022</p>
+            <h3>IB Diploma Programme</h3>
+            <p class="place">Taken alongside the Spanish Bachillerato</p>
+            <p class="note">Higher Level in Physics, Chemistry, Biology and Mathematics. Extended Essay in Physics.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 class="section-title" id="projects-title" data-reveal>Projects</h2>
+        <p class="section-lead" data-reveal>A space that will grow as I build things, in my degree and on my own.</p>
+
+        <!--
+          CÓMO PASAR UNA TARJETA DE "COMING SOON" A PROYECTO TERMINADO:
+          1. Cambia el título (<h3>) y la descripción (<p>).
+          2. Borra la línea <span class="badge">Coming soon</span>.
+          3. Añade un enlace justo antes de </article>, por ejemplo:
+             <a class="project-link" href="https://github.com/tu-usuario/tu-proyecto">View code</a>
+          Para añadir otra tarjeta, copia un <article> entero.
+        -->
+        <div class="projects">
+          <article class="glass card project" data-reveal>
+            <span class="badge">Coming soon</span>
+            <h3>Market analysis with Python</h3>
+            <p>Exploring financial market data with Python.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>Python</li>
+              <li>Data analysis</li>
+            </ul>
+          </article>
+
+          <article class="glass card project" data-reveal style="--delay: 0.08s">
+            <span class="badge">Coming soon</span>
+            <h3>Machine learning project</h3>
+            <p>A hands-on project applying what I'm learning in my AI degree.</p>
+            <ul class="tags" aria-label="Tools">
+              <li>Python</li>
+              <li>Machine learning</li>
+            </ul>
+          </article>
+
+          <article class="glass card project" data-reveal style="--delay: 0.16s">
+            <span class="badge">Coming soon</span>
+            <h3>Next idea</h3>
+            <p>Space reserved for whatever I build next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 class="section-title" id="experience-title" data-reveal>Experience</h2>
+        <div class="glass card" data-reveal>
+          <ul class="jobs">
+            <li>
+              <p class="job"><strong>H&amp;M</strong> <span>Sales Associate</span></p>
+              <p class="date">2026 – present</p>
+            </li>
+            <li>
+              <p class="job"><strong>Foot Locker Netherlands</strong> <span>Sales Associate</span></p>
+              <p class="date">2025 – 2026</p>
+            </li>
+            <li>
+              <p class="job"><strong>Idealista</strong> <span>Mortgage administration</span></p>
+              <p class="date">2023</p>
+            </li>
+            <li>
+              <p class="job"><strong>El Corte Inglés</strong> <span>Online order preparation</span></p>
+              <p class="date">2022</p>
+            </li>
+            <li>
+              <p class="job"><strong>Zara (Inditex)</strong> <span>Warehouse assistant</span></p>
+              <p class="date">2022</p>
+            </li>
+            <li>
+              <p class="job"><strong>Doctors Without Borders</strong> <span>Partner recruitment</span></p>
+              <p class="date">2022</p>
+            </li>
+          </ul>
+
+          <h3 class="subheading">Volunteering</h3>
+          <ul class="jobs">
+            <li>
+              <p class="job"><strong>Mancomunidad Henares animal shelter</strong> <span>Volunteer</span></p>
+              <p class="date">2020 – 2023</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 class="section-title" id="contact-title" data-reveal>Contact</h2>
+        <div class="glass card contact-card" data-reveal>
+          <p class="section-lead">Want to talk about AI, a project or an internship? Send me an email.</p>
+          <!-- <wbr> marca dónde puede partirse la dirección si no cabe en una línea -->
+          <a class="contact-email" href="mailto:lukas.ramon2004@gmail.com">lukas.ramon2004@<wbr>gmail.com</a>
+
+          <div class="contact-actions">
+            <button class="button glass copy-button" type="button" data-copy="lukas.ramon2004@gmail.com">Copy address</button>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- La "ó" del enlace de LinkedIn va escrita como %C3%B3, que es como viaja por internet. -->
+          <ul class="socials">
+            <li><a class="social" href="https://www.linkedin.com/in/lucas-ram%C3%B3n-manzano-006161314/" target="_blank" rel="me noopener">LinkedIn</a></li>
+            <li><a class="social" href="https://github.com/lukitukixx" target="_blank" rel="me noopener">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Lucas Ramón Manzano</p>
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

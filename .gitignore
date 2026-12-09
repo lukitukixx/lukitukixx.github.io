@@ -1,0 +1,20 @@
+# Archivos que NO deben subirse a GitHub (ni publicarse en la web)
+
+# Tu foto original: la web usa la versión optimizada images/lucas.jpg
+photo.jpg
+photo.jpeg
+photo.png
+photo.heic
+
+# Configuración y capturas de las pruebas locales
+.claude/
+.playwright-mcp/
+
+# Archivos que crea macOS
+.DS_Store
+
+# Notas de trabajo que no forman parte de la web
+LINKEDIN.md
+
+# Notas de trabajo locales (plan del proyecto)
+PLAN.md
