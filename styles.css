@@ -643,6 +643,18 @@ img {
   font-weight: 600;
 }
 
+/* Varios enlaces en una tarjeta: uno al lado del otro, abajo del todo */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: auto;
+}
+
+.project-links .project-link {
+  margin-top: 0;
+}
+
 /* ---------- Experience ---------- */
 
 .jobs {
